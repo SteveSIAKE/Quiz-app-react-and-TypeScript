@@ -1,0 +1,6 @@
+
+{
+  "name": "JavaQuiz Master",
+  "description": "A comprehensive quiz platform inspired by Java pedagogical objectives, featuring CRUD for quizzes, multiple question types (MCQ, True/False, Short Answer), and AI-powered quiz generation.",
+  "requestFramePermissions": []
+}

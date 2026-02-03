@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulaire d'inscription</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <form id="formInscription">
+            <h2>Formulaire d'inscription</h2>
+            <label>Nom :</label>
+            <input type="text" id="nom" required><br><br>
+            <label>Prénom :</label>
+            <input type="text" id="prenom"><br><br>
+            <label>Âge :</label>
+            <input type="number" id="age"><br><br>
+            <label>Sexe :</label>
+            <select id="sexe">
+                <option value="">--Choisir--</option>
+                <option value="Masculin">Masculin</option>
+                <option value="Féminin">Féminin</option>
+            </select><br><br>
+                <label>Classe :</label>
+                <select id="classe">
+                <option value="">--Choisir--</option>
+                <option value="Première C">Première C</option>
+                <option value="Première D">Première D</option>
+                <option value="Première TI">Première TI</option>
+            </select><br><br>
+            <button type="button" onclick="verifier()">Envoyer</button>
+        </form><script src="script.js"></script>
+    </body>
+</html>
